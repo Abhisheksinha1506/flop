@@ -1,0 +1,1 @@
+Five innings of timed batting and fielding against the computer.
